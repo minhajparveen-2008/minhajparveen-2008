@@ -1,5 +1,9 @@
 # Hi, I'm Minhaj Parveen H. 👋
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+%26+Software+Developer;Java+%26+DSA+Enthusiast;Building+Intelligent+Applications;Open+Source+Contributor" />
+</p>
+
 ### AI & Software Developer | Problem Solver | Open-Source Contributor
 
 🎓 2nd-Year B.E. Computer Science Engineering Student
