@@ -54,8 +54,6 @@ I enjoy building intelligent solutions, solving challenging problems and turning
 
 ## 📊 GitHub Stats
 
-## 📊 GitHub Stats
-
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=minhajparveen-2008&theme=tokyonight" width="100%" />
 </p>
