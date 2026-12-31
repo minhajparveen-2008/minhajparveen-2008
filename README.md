@@ -54,9 +54,15 @@ I enjoy building intelligent solutions, solving challenging problems and turning
 
 ## 📊 GitHub Stats
 
+## 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=minhajparveen-2008&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhajparveen-2008&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=minhajparveen-2008&theme=tokyonight" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=minhajparveen-2008&theme=tokyonight" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=minhajparveen-2008&theme=tokyonight" height="180" />
 </p>
 
 ## 🔥 Contribution Streak
