@@ -52,3 +52,16 @@ I enjoy building intelligent solutions, solving challenging problems and turning
 
 ⭐ *Building with curiosity. Solving with logic. Innovating with purpose.*
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=minhajparveen-2008&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minhajparveen-2008&layout=compact&theme=tokyonight" height="165" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=minhajparveen-2008&theme=tokyonight" />
+</p>
+
