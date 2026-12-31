@@ -69,6 +69,19 @@ I enjoy building intelligent solutions, solving challenging problems and turning
 
 ---
 
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/minhajparveen1008/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/minhajparveen-2008">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+💡 Always interested in collaborating on AI, software development, open-source projects, and innovative ideas.
+
 ⭐ *Building with curiosity. Solving with logic. Innovating with purpose.*
 
 ## 📊 GitHub Stats
