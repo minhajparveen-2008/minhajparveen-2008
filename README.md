@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Minhaj Parveen H. 👋
 
-<!--
-**minhajparveen-2008/minhajparveen-2008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI & Software Developer | Problem Solver | Open-Source Contributor
 
-Here are some ideas to get you started:
+🎓 2nd-Year B.E. Computer Science Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building intelligent solutions, solving challenging problems and turning innovative ideas into real-world applications.
+
+🏆 **ACHIEVEMENTS & RECOGNITION**
+
+- 🌍 **NASA Space Apps Challenge 2026** – No. 1 Global Nominee from Virudhunagar Local Event.
+- 🥇 **CodeRelay 2026** – 1st Place Winner, National-Level Symposium.
+- 🚀 **GirlScript Summer of Code 2026** – Global Top 5% Contributor.
+- 💻 **650+ LeetCode Problems** – Strong problem-solving experience.
+- 🏅 **6× National-Level Hackathon Finalist** – Recognized across multiple innovation challenges.
+- 🎯 **Prep2Placement** – Top 25 among 450+ CSE participants.
+- 🔬 **Easwari Research Internship** – Selected among the Top 8 candidates.
+
+---
+
+### 💻 TECHNICAL SKILLS
+
+- **Languages:** Java, C, C++
+- **Development:** Full-Stack Development, REST APIs, MERN
+- **AI & Emerging Tech:** Artificial Intelligence, Generative AI, RAG, Agentic AI
+- **Core CS:** Data Structures & Algorithms, OOP, DBMS, SQL
+
+---
+
+### 🚀 WHAT I'M WORKING ON
+
+- Building AI-powered applications and intelligent systems.
+- Exploring Retrieval-Augmented Generation and Agentic AI.
+- Strengthening Java and Data Structures & Algorithms.
+- Contributing to open-source projects.
+
+---
+
+### 📊 GITHUB CONTRIBUTIONS
+
+\<!-- Add GitHub stats and streak cards here after your repositories are ready -->
+
+---
+
+### 🌐 CONNECT WITH ME
+
+- LinkedIn: [https://www.linkedin.com/in/minhajparveen1008/](https://www.linkedin.com/in/minhajparveen1008/)
+- LeetCode: [https://leetcode.com/u/Minhaj_Parveen08/](https://leetcode.com/u/Minhaj_Parveen08/)
+- Email: 7558minhaj2008\@gmail.com
+
+---
+
+⭐ *Building with curiosity. Solving with logic. Innovating with purpose.*
+
