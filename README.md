@@ -31,6 +31,21 @@ I enjoy building intelligent solutions, solving challenging problems and turning
 
 ---
 
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,js,react,nodejs,express,mongodb,mysql,git,github,vscode" />
+</p>
+
+## 🤖 AI & Emerging Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative_AI-FF6F00?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Agentic_AI-8A2BE2?style=for-the-badge" />
+</p>
+
 ### 🚀 WHAT I'M WORKING ON
 
 - Building AI-powered applications and intelligent systems.
